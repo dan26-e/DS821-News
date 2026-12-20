@@ -1,0 +1,23 @@
+# The repository contains source code and documentation only.
+.idea/
+.vscode/
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.iml
+.DS_Store
+Thumbs.db
+.env*
+*.log
+*.part
+*.pdf
+*.docx
+*.zip
+*.csv
+*.onnx
+/raw/
+/model/
+/data/
+/results/
